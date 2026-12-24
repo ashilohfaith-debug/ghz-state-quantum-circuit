@@ -5,7 +5,9 @@
   <a href="#circuit-implementation">Circuit Implementation</a> •
   <a href="#tools-and-technologies">Tools and Technologies</a> •
   <a href="#simulation">Simulation</a> •
-  <a href="#measurement-results">Measurement Results</a> •
+  <a href="#measurement-results">Measurement Results</a>
+</p>
+<p align="center">
   <a href="#observations">Observations</a> •
   <a href="#project-structure">Project Structure</a> •
   <a href="#installation">Installation</a> •
