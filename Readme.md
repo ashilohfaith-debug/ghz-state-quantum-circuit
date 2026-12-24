@@ -1,8 +1,21 @@
-# 3-Qubit GHZ State Simulation Using Qiskit
+<h1 align="center">3-Qubit GHZ State Simulation Using Qiskit</h1>
+
+<p align="center">
+  <a href="#overview">Overview</a> •
+  <a href="#objective">Objective</a> •
+  <a href="#requirements">Requirements</a> •
+  <a href="#circuit-implementation">Circuit Implementation</a> •
+  <a href="#simulation-results">Simulation Results</a> •
+  <a href="#observations">Observations</a> •
+  <a href="#installation">Installation</a> •
+  <a href="#conclusion">Conclusion</a>
+</p>
 
 ## Overview
 
-This project implements and simulates a three-qubit Greenberger–Horne–Zeilinger (GHZ) state using Qiskit. The experiment demonstrates quantum superposition and multipartite entanglement through a simple quantum circuit.
+This project implements and simulates a three-qubit Greenberger–Horne–Zeilinger (GHZ) state using Qiskit. The experiment demonstrates quantum superposition and multipartite entanglement through a simple quantum circuit. 
+
+This project has been done for the Quantum Computing Virtual Internship by 1M1B in collaboration with AICTE and IBM Skillsbuild.
 
 The target GHZ state is:
 
@@ -78,14 +91,11 @@ pip install -r requirements.txt
 
 ## Execution
 
-Open `GHZ_State_Quantum_Circuit.ipynb` using Google Colab or Jupyter Notebook and execute the cells sequentially to construct the circuit, run the simulation, and visualize the measurement results.
+Open `GHZ-State-Quantum-Circuit.ipynb` using Google Colab or Jupyter Notebook and execute the cells sequentially to construct the circuit, run the simulation, and visualize the measurement results.
 
 ## Conclusion
 
 The experiment successfully demonstrates the preparation and simulation of a three-qubit GHZ state using Qiskit. The measurement distribution is consistent with the theoretical expectation of equal probabilities for the `000` and `111` states.
 
-## Author
+distribution is consistent with the theoretical expectation of approximately equal probabilities for the `000` and `111` states.
 
-**YOUR NAME**
-
-GitHub: [YOUR-USERNAME](https://github.com/YOUR-USERNAME)
