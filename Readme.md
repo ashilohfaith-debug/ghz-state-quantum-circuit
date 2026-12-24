@@ -19,9 +19,9 @@ This project has been done for the Quantum Computing Virtual Internship by 1M1B 
 
 The target GHZ state is:
 
-\[
+$$
 |\text{GHZ}\rangle = \frac{|000\rangle + |111\rangle}{\sqrt{2}}
-\]
+$$
 
 ## Objective
 
