@@ -47,7 +47,7 @@ The circuit is constructed using the following sequence of quantum gates:
 
 The circuit was executed using the Qiskit Aer simulator with **1,024 shots**.
 
-### Measurement Results
+## Measurement Results
 
 | Measurement State | Number of Shots | Probability |
 |:---:|---:|---:|
@@ -55,7 +55,7 @@ The circuit was executed using the Qiskit Aer simulator with **1,024 shots**.
 | `111` | 509 | 49.71% |
 | **Total** | **1,024** | **100%** |
 
-### Observations
+## Observations
 
 - The simulation produced only two measurement outcomes: `000` and `111`.
 - Both outcomes occurred with approximately equal probabilities.
