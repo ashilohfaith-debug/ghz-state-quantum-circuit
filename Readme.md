@@ -9,15 +9,12 @@
   <a href="#observations">Observations</a> •
   <a href="#project-structure">Project Structure</a> •
   <a href="#installation">Installation</a> •
-  <a href="#execution">Execution</a> •
-  <a href="#conclusion">Conclusion</a>
+  <a href="#execution">Execution</a> 
 </p>
 
 ## Overview
 
 This project implements and simulates a three-qubit Greenberger–Horne–Zeilinger (GHZ) state using Qiskit. The experiment demonstrates quantum superposition and multipartite entanglement through a simple quantum circuit. 
-
-This project has been done for the Quantum Computing Virtual Internship by 1M1B in collaboration with AICTE and IBM Skillsbuild.
 
 The target GHZ state is:
 
@@ -25,11 +22,13 @@ $$
 |\text{GHZ}\rangle = \frac{|000\rangle + |111\rangle}{\sqrt{2}}
 $$
 
+This project has been done for the Quantum Computing Virtual Internship by 1M1B in collaboration with AICTE and IBM Skillsbuild.
+
 ## Circuit Implementation
 
 The circuit is constructed using the following sequence of quantum gates:
 
-1. Initialize three qubits in the \(|000\rangle\) state.
+1. Initialize three qubits in the $|000\rangle$ state.
 2. Apply a Hadamard (H) gate to qubit 0 to create a superposition.
 3. Apply a CNOT gate with qubit 0 as the control and qubit 1 as the target.
 4. Apply another CNOT gate with qubit 0 as the control and qubit 2 as the target.
@@ -89,7 +88,3 @@ pip install -r requirements.txt
 ## Execution
 
 Open `GHZ-State-Quantum-Circuit.ipynb` using Google Colab or Jupyter Notebook and execute the cells sequentially to construct the circuit, run the simulation, and visualize the measurement results.
-
-## Conclusion
-
-The experiment successfully demonstrates the preparation and simulation of a three-qubit GHZ state using Qiskit. The measurement distribution is consistent with the theoretical expectation of equal probabilities for the `000` and `111` states.
