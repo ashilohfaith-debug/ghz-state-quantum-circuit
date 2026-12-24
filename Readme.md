@@ -2,12 +2,13 @@
 
 <p align="center">
   <a href="#overview">Overview</a> •
-  <a href="#objective">Objective</a> •
-  <a href="#requirements">Requirements</a> •
   <a href="#circuit-implementation">Circuit Implementation</a> •
-  <a href="#simulation-results">Simulation Results</a> •
+  <a href="#tools-and-technologies">Tools and Technologies</a> •
+  <a href="#simulation">Simulation</a> •
   <a href="#observations">Observations</a> •
+  <a href="#project-structure">Project Structure</a> •
   <a href="#installation">Installation</a> •
+  <a href="#execution">Execution</a> •
   <a href="#conclusion">Conclusion</a>
 </p>
 
@@ -22,10 +23,6 @@ The target GHZ state is:
 $$
 |\text{GHZ}\rangle = \frac{|000\rangle + |111\rangle}{\sqrt{2}}
 $$
-
-## Objective
-
-To construct a three-qubit quantum circuit, prepare a GHZ state, simulate its execution, and analyze the resulting measurement distribution.
 
 ## Circuit Implementation
 
@@ -70,8 +67,7 @@ The circuit was executed using the Qiskit Aer simulator with **1,024 shots**.
 quantum-ghz-state/
 │
 ├── GHZ_State_Quantum_Circuit.ipynb
-├── README.md
-└── requirements.txt
+└── README.md
 ```
 
 ## Installation
