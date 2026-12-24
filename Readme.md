@@ -93,5 +93,3 @@ Open `GHZ-State-Quantum-Circuit.ipynb` using Google Colab or Jupyter Notebook an
 ## Conclusion
 
 The experiment successfully demonstrates the preparation and simulation of a three-qubit GHZ state using Qiskit. The measurement distribution is consistent with the theoretical expectation of equal probabilities for the `000` and `111` states.
-
-distribution is consistent with the theoretical expectation of approximately equal probabilities for the `000` and `111` states.
