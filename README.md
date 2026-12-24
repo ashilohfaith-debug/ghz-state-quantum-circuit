@@ -66,7 +66,7 @@ The circuit was executed using the Qiskit Aer simulator with **1,024 shots**.
 ## Project Structure
 
 ```text
-quantum-ghz-state/
+ghz-state-quantum-circuit/
 │
 ├── GHZ_State_Quantum_Circuit.ipynb
 └── README.md
@@ -77,14 +77,8 @@ quantum-ghz-state/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/quantum-ghz-state.git
-cd quantum-ghz-state
-```
-
-Install the required dependencies:
-
-```bash
-pip install -r requirements.txt
+git clone https://github.com/YOUR-USERNAME/ghz-state-quantum-circuit.git
+cd ghz-state-quantum-circuit
 ```
 
 ## Execution
