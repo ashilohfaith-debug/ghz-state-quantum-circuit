@@ -53,8 +53,8 @@ The circuit was executed using the Qiskit Aer simulator with **1,024 shots**.
 
 | Measurement State | Number of Shots | Probability |
 |:---:|---:|---:|
-| `000` | 510 | 49.80% |
-| `111` | 514 | 50.20% |
+| `000` | 515 | 50.29% |
+| `111` | 509 | 49.71% |
 | **Total** | **1,024** | **100%** |
 
 ### Observations
@@ -98,4 +98,3 @@ Open `GHZ-State-Quantum-Circuit.ipynb` using Google Colab or Jupyter Notebook an
 The experiment successfully demonstrates the preparation and simulation of a three-qubit GHZ state using Qiskit. The measurement distribution is consistent with the theoretical expectation of equal probabilities for the `000` and `111` states.
 
 distribution is consistent with the theoretical expectation of approximately equal probabilities for the `000` and `111` states.
-
